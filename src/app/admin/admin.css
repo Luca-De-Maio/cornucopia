@@ -1,0 +1,47 @@
+.adminbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+.adminbar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; min-height: 52px; max-width: 1180px; }
+.adminbar a { text-decoration: none; font-weight: 600; font-size: 15px; }
+.adminbar .sp { flex: 1; }
+.admin { max-width: 1180px; padding-top: 20px; padding-bottom: 48px; }
+.dates { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 16px; }
+.dates a { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; text-decoration: none; font-size: 14px; color: var(--ink); background: var(--surface); }
+.dates a.on { background: var(--green); color: var(--green-ink); border-color: var(--green); }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; min-width: 130px; }
+.stat b { display: block; font-size: 22px; }
+.inline { display: inline-flex; gap: 6px; align-items: center; }
+.inline select, .inline input { width: auto; padding: 5px 8px; }
+td input.w { width: 90px; }
+.sheet { break-inside: avoid; page-break-inside: avoid; margin-bottom: 16px; }
+.sheet h2 { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.box { display: inline-block; width: 14px; height: 14px; border: 1.5px solid var(--ink); border-radius: 3px; vertical-align: -2px; margin-right: 6px; }
+.flag { display: inline-block; font-weight: 800; border: 2px solid var(--ink); border-radius: 6px; padding: 0 6px; font-size: 14px; }
+
+/* Etiquetas: 100 × 60 mm para impresora térmica */
+.labels { display: flex; flex-wrap: wrap; gap: 8px; }
+.label { width: 100mm; height: 60mm; border: 1px dashed var(--line); border-radius: 4px; padding: 3mm 4mm; display: flex; gap: 3mm; background: #fff; color: #111; overflow: hidden; }
+.label .main { flex: 1; display: flex; flex-direction: column; gap: 1mm; min-width: 0; }
+.label .big { font-size: 20pt; font-weight: 800; line-height: 1; }
+.label .name { font-size: 13pt; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.label .meta { font-size: 9.5pt; line-height: 1.25; }
+.label img { width: 24mm; height: 24mm; }
+.label .qr { display: flex; flex-direction: column; align-items: center; gap: 1mm; }
+.label .contents { font-size: 7.5pt; line-height: 1.2; overflow: hidden; }
+.label.prodlabel { height: 30mm; width: 60mm; }
+.label.prodlabel .big { font-size: 15pt; }
+
+.noprint { }
+@media print {
+  .adminbar, .noprint, .dates { display: none !important; }
+  body { background: #fff; color: #111; }
+  .card { border: none; padding: 0; }
+  .label { border: none; page-break-after: always; break-after: page; }
+  .sheet { page-break-after: always; break-after: page; }
+  @page { margin: 8mm; }
+}
+/* Estación de armado (P12): pensada para el celular apoyado en la mesa, con guantes. */
+.station .btn.big { min-height: 48px; min-width: 96px; font-size: 17px; }
+.station .big-input { min-height: 48px; width: 110px; font-size: 18px; }
+.station-items { list-style: none; padding: 0; display: grid; gap: 8px; }
+.station-items .st-listo, .station-items .st-reemplazado { opacity: 0.65; }
+.station-items .st-falta { opacity: 0.65; border-style: dashed; }

@@ -1,0 +1,1464 @@
+[
+ {
+  "slug": "ajo",
+  "name": "Ajo",
+  "category": "Verduras",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.05,
+  "bulto_qty": 80,
+  "bulto_label": "bulto 4 kg (~80 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 980,
+  "presentation": "unidad",
+  "sort": 0,
+  "arta": {
+   "nombre": "AJO",
+   "presentacion": "unidad",
+   "precio": 1089.0
+  }
+ },
+ {
+  "slug": "berenjena",
+  "name": "Berenjena",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10.0,
+  "bulto_label": "bulto 10 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3750,
+  "presentation": "",
+  "sort": 1,
+  "arta": {
+   "nombre": "BERENJENA",
+   "presentacion": "500 g",
+   "precio": 2085.5
+  }
+ },
+ {
+  "slug": "boniato",
+  "name": "Boniato",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 4160,
+  "presentation": "",
+  "sort": 2,
+  "arta": {
+   "nombre": "BOÑIATO",
+   "presentacion": "500 g",
+   "precio": 2310.0
+  }
+ },
+ {
+  "slug": "cabutia",
+  "name": "Cabutia",
+  "category": "Verduras",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 1.5,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 2670,
+  "presentation": "unidad",
+  "sort": 3,
+  "arta": {
+   "nombre": "CABUTIA",
+   "presentacion": "unidad",
+   "precio": 2970.0
+  }
+ },
+ {
+  "slug": "calabaza",
+  "name": "Calabaza",
+  "category": "Verduras",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 2.5,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3460,
+  "presentation": "unidad",
+  "sort": 4,
+  "arta": {
+   "nombre": "CALABAZA",
+   "presentacion": "unidad",
+   "precio": 3850.0
+  }
+ },
+ {
+  "slug": "cebolla-morada",
+  "name": "Cebolla morada",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 20.0,
+  "bulto_label": "bulto 20 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3460,
+  "presentation": "",
+  "sort": 5,
+  "arta": {
+   "nombre": "CEBOLLA MORADA",
+   "presentacion": "500 g",
+   "precio": 1925.0
+  }
+ },
+ {
+  "slug": "chaucha",
+  "name": "Chaucha",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10.0,
+  "bulto_label": "bulto 10 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3460,
+  "presentation": "",
+  "sort": 6,
+  "arta": {
+   "nombre": "CHAUCHA",
+   "presentacion": "500 gs",
+   "precio": 1925.0
+  }
+ },
+ {
+  "slug": "choclo",
+  "name": "Choclo",
+  "category": "Verduras",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 50,
+  "bulto_label": "bulto 15 kg (~50 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 980,
+  "presentation": "unidad",
+  "sort": 7,
+  "arta": {
+   "nombre": "CHOCLO",
+   "presentacion": "unidad",
+   "precio": 1089.0
+  }
+ },
+ {
+  "slug": "coliflor",
+  "name": "Coliflor",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 15.0,
+  "bulto_label": "bulto 15 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3560,
+  "presentation": "",
+  "sort": 8,
+  "arta": {
+   "nombre": "COLIFLOR",
+   "presentacion": "500 g",
+   "precio": 1980.0
+  }
+ },
+ {
+  "slug": "morron-amarillo",
+  "name": "Morrón amarillo",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3460,
+  "presentation": "",
+  "sort": 9,
+  "arta": {
+   "nombre": "MORRÓN AMARILLO",
+   "presentacion": "500g",
+   "precio": 1925.0
+  }
+ },
+ {
+  "slug": "papines",
+  "name": "Papines",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 2870,
+  "presentation": "",
+  "sort": 10,
+  "arta": {
+   "nombre": "PAPINES",
+   "presentacion": "500 gs",
+   "precio": 1595.0
+  }
+ },
+ {
+  "slug": "pepino",
+  "name": "Pepino",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 18.0,
+  "bulto_label": "bulto 18 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1980,
+  "presentation": "",
+  "sort": 11,
+  "arta": {
+   "nombre": "PEPINO",
+   "presentacion": "500gs",
+   "precio": 1100.0
+  }
+ },
+ {
+  "slug": "rabanitos",
+  "name": "Rabanitos",
+  "category": "Verduras",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 17,
+  "bulto_label": "bulto 5 kg (~17 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 980,
+  "presentation": "atado",
+  "sort": 12,
+  "arta": {
+   "nombre": "RABANITOS",
+   "presentacion": "unidad",
+   "precio": 1089.0
+  }
+ },
+ {
+  "slug": "remolacha",
+  "name": "Remolacha",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10.0,
+  "bulto_label": "bulto 10 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 2190,
+  "presentation": "",
+  "sort": 13,
+  "arta": {
+   "nombre": "REMOLACHA",
+   "presentacion": "500 g",
+   "precio": 1215.5
+  }
+ },
+ {
+  "slug": "repollo-blanco",
+  "name": "Repollo blanco",
+  "category": "Verduras",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 1.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto 15 kg (~12 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1290,
+  "presentation": "unidad",
+  "sort": 14,
+  "arta": {
+   "nombre": "REPOLLO BLANCO",
+   "presentacion": "unidad",
+   "precio": 1429.0
+  }
+ },
+ {
+  "slug": "repollo-rojo",
+  "name": "Repollo rojo",
+  "category": "Verduras",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 1.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto 15 kg (~12 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1290,
+  "presentation": "unidad",
+  "sort": 15,
+  "arta": {
+   "nombre": "REPOLLO ROJO",
+   "presentacion": "unidad",
+   "precio": 1429.0
+  }
+ },
+ {
+  "slug": "tomate-cherry",
+  "name": "Tomate cherry",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 18.0,
+  "bulto_label": "bulto 18 kg",
+  "storage": "fragil",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 5440,
+  "presentation": "",
+  "sort": 16,
+  "arta": {
+   "nombre": "TOMATE CHERRY",
+   "presentacion": "500 gs",
+   "precio": 3025.0
+  }
+ },
+ {
+  "slug": "tomate-cherry-amarillo",
+  "name": "Tomate cherry amarillo",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "fragil",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 7090,
+  "presentation": "",
+  "sort": 17,
+  "arta": {
+   "nombre": "CHERRY AMARILLO",
+   "presentacion": "500 GR",
+   "precio": 3937.5
+  }
+ },
+ {
+  "slug": "zucchini",
+  "name": "Zucchini",
+  "category": "Verduras",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1630,
+  "presentation": "",
+  "sort": 18,
+  "arta": {
+   "nombre": "ZUCCINI",
+   "presentacion": "500 g",
+   "precio": 907.5
+  }
+ },
+ {
+  "slug": "batata",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 19
+ },
+ {
+  "slug": "brocoli",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 20
+ },
+ {
+  "slug": "cebolla",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 21
+ },
+ {
+  "slug": "morron-rojo",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 22
+ },
+ {
+  "slug": "morron-verde",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 23
+ },
+ {
+  "slug": "papa",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 24
+ },
+ {
+  "slug": "tomate-perita",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 25
+ },
+ {
+  "slug": "tomate-redondo",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 26
+ },
+ {
+  "slug": "zanahoria",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 27
+ },
+ {
+  "slug": "zapallito",
+  "curado": true,
+  "category": "Verduras",
+  "sort": 28
+ },
+ {
+  "slug": "acelga",
+  "name": "Acelga",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.6,
+  "bulto_qty": 17,
+  "bulto_label": "bulto 10 kg (~17 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1730,
+  "presentation": "atado",
+  "sort": 29,
+  "arta": {
+   "nombre": "ACELGA",
+   "presentacion": "unidad",
+   "precio": 1925.0
+  }
+ },
+ {
+  "slug": "akusay",
+  "name": "Akusay",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 1.0,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1780,
+  "presentation": "unidad",
+  "sort": 30,
+  "arta": {
+   "nombre": "AKUSAY",
+   "presentacion": "UN",
+   "precio": 1983.0
+  }
+ },
+ {
+  "slug": "albahaca",
+  "name": "Albahaca",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.1,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1880,
+  "presentation": "atado",
+  "sort": 31,
+  "arta": {
+   "nombre": "ALBAHACA",
+   "presentacion": "unidad",
+   "precio": 2090.0
+  }
+ },
+ {
+  "slug": "apio",
+  "name": "Apio",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.6,
+  "bulto_qty": 10,
+  "bulto_label": "bulto 6 kg (~10 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1980,
+  "presentation": "unidad",
+  "sort": 32,
+  "arta": {
+   "nombre": "APIO",
+   "presentacion": "unidad",
+   "precio": 2199.0
+  }
+ },
+ {
+  "slug": "espinaca",
+  "name": "Espinaca",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.35,
+  "bulto_qty": 14,
+  "bulto_label": "bulto 5 kg (~14 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1580,
+  "presentation": "atado",
+  "sort": 33,
+  "arta": {
+   "nombre": "ESPINACA",
+   "presentacion": "unidad",
+   "precio": 1760.0
+  }
+ },
+ {
+  "slug": "hinojo",
+  "name": "Hinojo",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.4,
+  "bulto_qty": 38,
+  "bulto_label": "bulto 15 kg (~38 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1340,
+  "presentation": "unidad",
+  "sort": 34,
+  "arta": {
+   "nombre": "HINOJO",
+   "presentacion": "un",
+   "precio": 1485.0
+  }
+ },
+ {
+  "slug": "kale",
+  "name": "Kale",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1680,
+  "presentation": "atado",
+  "sort": 35,
+  "arta": {
+   "nombre": "KALE",
+   "presentacion": "unidad",
+   "precio": 1869.0
+  }
+ },
+ {
+  "slug": "lechuga-criolla",
+  "name": "Lechuga criolla",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.35,
+  "bulto_qty": 23,
+  "bulto_label": "bulto 8 kg (~23 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1460,
+  "presentation": "planta ≈ 350 g",
+  "sort": 36,
+  "arta": {
+   "nombre": "LECHUGA CRIOLLA",
+   "presentacion": "250 g",
+   "precio": 1155.0
+  }
+ },
+ {
+  "slug": "lechuga-francesa",
+  "name": "Lechuga francesa",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.35,
+  "bulto_qty": 23,
+  "bulto_label": "bulto 8 kg (~23 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1210,
+  "presentation": "planta ≈ 350 g",
+  "sort": 37,
+  "arta": {
+   "nombre": "LECHUGA FRANCESA",
+   "presentacion": "250 g",
+   "precio": 962.5
+  }
+ },
+ {
+  "slug": "lechuga-manteca",
+  "name": "Lechuga manteca",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.35,
+  "bulto_qty": 23,
+  "bulto_label": "bulto 8 kg (~23 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1460,
+  "presentation": "planta ≈ 350 g",
+  "sort": 38,
+  "arta": {
+   "nombre": "LECHUGA MANTECA",
+   "presentacion": "250 g",
+   "precio": 1155.0
+  }
+ },
+ {
+  "slug": "lechuga-morada",
+  "name": "Lechuga morada",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.35,
+  "bulto_qty": 23,
+  "bulto_label": "bulto 8 kg (~23 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 1590,
+  "presentation": "planta ≈ 350 g",
+  "sort": 39,
+  "arta": {
+   "nombre": "LECHUGA MORADA",
+   "presentacion": "250 g",
+   "precio": 1265.0
+  }
+ },
+ {
+  "slug": "pak-choi",
+  "name": "Pak choi",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 10,
+  "bulto_label": "bulto 3 kg (~10 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 730,
+  "presentation": "atado",
+  "sort": 40,
+  "arta": {
+   "nombre": "PACK CHOI",
+   "presentacion": "UN",
+   "precio": 811.0
+  }
+ },
+ {
+  "slug": "perejil",
+  "name": "Perejil",
+  "category": "Hojas y verdes",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10.0,
+  "bulto_label": "bulto 10 kg",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3070,
+  "presentation": "",
+  "sort": 41,
+  "arta": {
+   "nombre": "PEREJIL",
+   "presentacion": "500gs",
+   "precio": 1705.0
+  }
+ },
+ {
+  "slug": "puerro",
+  "name": "Puerro",
+  "category": "Hojas y verdes",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3070,
+  "presentation": "",
+  "sort": 42,
+  "arta": {
+   "nombre": "PUERRO",
+   "presentacion": "500gs",
+   "precio": 1705.0
+  }
+ },
+ {
+  "slug": "radicheta",
+  "name": "Radicheta",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 10,
+  "bulto_label": "bulto 3 kg (~10 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 590,
+  "presentation": "atado",
+  "sort": 43,
+  "arta": {
+   "nombre": "RADICHETA",
+   "presentacion": "un",
+   "precio": 660.0
+  }
+ },
+ {
+  "slug": "rucula",
+  "name": "Rúcula",
+  "category": "Hojas y verdes",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.2,
+  "bulto_qty": 15,
+  "bulto_label": "bulto 3 kg (~15 u.)",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 520,
+  "presentation": "atado",
+  "sort": 44,
+  "arta": {
+   "nombre": "RÚCULA",
+   "presentacion": "unidad",
+   "precio": 578.0
+  }
+ },
+ {
+  "slug": "verdeo",
+  "name": "Verdeo",
+  "category": "Hojas y verdes",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto verduras (a definir)",
+  "price": 3070,
+  "presentation": "",
+  "sort": 45,
+  "arta": {
+   "nombre": "VERDEO",
+   "presentacion": "500 g",
+   "precio": 1705.0
+  }
+ },
+ {
+  "slug": "lechuga",
+  "curado": true,
+  "category": "Hojas y verdes",
+  "sort": 46
+ },
+ {
+  "slug": "anana",
+  "name": "Ananá",
+  "category": "Frutas",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 1.5,
+  "bulto_qty": 12,
+  "bulto_label": "bulto 18 kg (~12 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 2960,
+  "presentation": "unidad",
+  "sort": 47,
+  "arta": {
+   "nombre": "ANANÁ",
+   "presentacion": "UNIDAD",
+   "precio": 3289.0
+  }
+ },
+ {
+  "slug": "arandanos",
+  "name": "Arándanos",
+  "category": "Frutas",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.125,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 2480,
+  "presentation": "bandeja 125 g",
+  "sort": 48,
+  "arta": {
+   "nombre": "ARANDANOS",
+   "presentacion": "bandeja 125 gs",
+   "precio": 2750.0
+  }
+ },
+ {
+  "slug": "ciruela",
+  "name": "Ciruela",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 12.0,
+  "bulto_label": "bulto 12 kg",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 8910,
+  "presentation": "",
+  "sort": 49,
+  "arta": {
+   "nombre": "CIRUELA",
+   "presentacion": "500 g",
+   "precio": 4950.0
+  }
+ },
+ {
+  "slug": "frutilla",
+  "name": "Frutilla",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 5.0,
+  "bulto_label": "bulto 5 kg",
+  "storage": "frio",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 4160,
+  "presentation": "",
+  "sort": 50,
+  "arta": {
+   "nombre": "FRUTILLA",
+   "presentacion": "500 gs",
+   "precio": 2310.0
+  }
+ },
+ {
+  "slug": "kiwi",
+  "name": "Kiwi",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 10.0,
+  "bulto_label": "bulto 10 kg",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 9900,
+  "presentation": "",
+  "sort": 51,
+  "arta": {
+   "nombre": "KIWI",
+   "presentacion": "500 gs",
+   "precio": 5500.0
+  }
+ },
+ {
+  "slug": "lima",
+  "name": "Lima",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.25,
+  "est_kg": 1.0,
+  "bulto_qty": 17.0,
+  "bulto_label": "bulto 17 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 5930,
+  "presentation": "",
+  "sort": 52,
+  "arta": {
+   "nombre": "LIMA",
+   "presentacion": "250gs",
+   "precio": 1648.0
+  }
+ },
+ {
+  "slug": "mandarina",
+  "name": "Mandarina",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 18.0,
+  "bulto_label": "bulto 18 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 1290,
+  "presentation": "",
+  "sort": 53,
+  "arta": {
+   "nombre": "MANDARINA",
+   "presentacion": "500 g",
+   "precio": 714.5
+  }
+ },
+ {
+  "slug": "mango",
+  "name": "Mango",
+  "category": "Frutas",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.4,
+  "bulto_qty": 10,
+  "bulto_label": "bulto 4 kg (~10 u.)",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 1980,
+  "presentation": "unidad",
+  "sort": 54,
+  "arta": {
+   "nombre": "MANGO",
+   "presentacion": "unidad",
+   "precio": 2200.0
+  }
+ },
+ {
+  "slug": "manzana-verde",
+  "name": "Manzana verde",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 18.0,
+  "bulto_label": "bulto 18 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 2480,
+  "presentation": "",
+  "sort": 55,
+  "arta": {
+   "nombre": "MANZANA VERDE",
+   "presentacion": "500 g",
+   "precio": 1375.0
+  }
+ },
+ {
+  "slug": "melon",
+  "name": "Melón",
+  "category": "Frutas",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 1.5,
+  "bulto_qty": 8,
+  "bulto_label": "bulto 12 kg (~8 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 7030,
+  "presentation": "unidad",
+  "sort": 56,
+  "arta": {
+   "nombre": "MELÓN",
+   "presentacion": "unidad",
+   "precio": 7810.0
+  }
+ },
+ {
+  "slug": "papaya",
+  "name": "Papaya",
+  "category": "Frutas",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 1.2,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 12600,
+  "presentation": "unidad",
+  "sort": 57,
+  "arta": {
+   "nombre": "PAPAYA",
+   "presentacion": "UN",
+   "precio": 14000.0
+  }
+ },
+ {
+  "slug": "pera",
+  "name": "Pera",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 18.0,
+  "bulto_label": "bulto 18 kg",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 2250,
+  "presentation": "",
+  "sort": 58,
+  "arta": {
+   "nombre": "PERA",
+   "presentacion": "500 g",
+   "precio": 1251.5
+  }
+ },
+ {
+  "slug": "platano",
+  "name": "Plátano",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 20.0,
+  "bulto_label": "bulto 20 kg",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 7560,
+  "presentation": "",
+  "sort": 59,
+  "arta": {
+   "nombre": "PLATANO",
+   "presentacion": "500gs",
+   "precio": 4200.0
+  }
+ },
+ {
+  "slug": "pomelo",
+  "name": "Pomelo",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 18.0,
+  "bulto_label": "bulto 18 kg",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 1190,
+  "presentation": "",
+  "sort": 60,
+  "arta": {
+   "nombre": "POMELO",
+   "presentacion": "500g",
+   "precio": 660.0
+  }
+ },
+ {
+  "slug": "uva-blanca",
+  "name": "Uva blanca",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 8.0,
+  "bulto_label": "bulto 8 kg",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 11070,
+  "presentation": "",
+  "sort": 61,
+  "arta": {
+   "nombre": "UVA  BLANCA",
+   "presentacion": "500 g",
+   "precio": 6152.5
+  }
+ },
+ {
+  "slug": "uva-negra-o-roja",
+  "name": "Uva negra o roja",
+  "category": "Frutas",
+  "unit": "kg",
+  "step": 0.5,
+  "est_kg": 1.0,
+  "bulto_qty": 8.0,
+  "bulto_label": "bulto 8 kg",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 8710,
+  "presentation": "",
+  "sort": 62,
+  "arta": {
+   "nombre": "UVA NEGRA/ROJA",
+   "presentacion": "500 GS",
+   "precio": 4840.0
+  }
+ },
+ {
+  "slug": "banana",
+  "curado": true,
+  "category": "Frutas",
+  "sort": 63
+ },
+ {
+  "slug": "limon",
+  "curado": true,
+  "category": "Frutas",
+  "sort": 64
+ },
+ {
+  "slug": "manzana-roja",
+  "curado": true,
+  "category": "Frutas",
+  "sort": 65
+ },
+ {
+  "slug": "naranja",
+  "curado": true,
+  "category": "Frutas",
+  "sort": 66
+ },
+ {
+  "slug": "palta-hass",
+  "curado": true,
+  "category": "Frutas",
+  "sort": 67
+ },
+ {
+  "slug": "alcaucil",
+  "name": "Alcaucil",
+  "category": "Estacionales y exóticos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 20,
+  "bulto_label": "bulto 6 kg (~20 u.)",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 2560,
+  "presentation": "unidad",
+  "sort": 68,
+  "arta": {
+   "nombre": "ALCAUCIL",
+   "presentacion": "UN",
+   "precio": 2844.0
+  }
+ },
+ {
+  "slug": "esparragos",
+  "name": "Espárragos",
+  "category": "Estacionales y exóticos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 12150,
+  "presentation": "paquete",
+  "sort": 69,
+  "arta": {
+   "nombre": "ESPARRAGOS",
+   "presentacion": "PAQUETE",
+   "precio": 13500.0
+  }
+ },
+ {
+  "slug": "flores-comestibles",
+  "name": "Flores comestibles",
+  "category": "Estacionales y exóticos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 5400,
+  "presentation": "bandeja",
+  "sort": 70,
+  "arta": {
+   "nombre": "FLORES COMESTIBLES",
+   "presentacion": "BANDEJA",
+   "precio": 6000.0
+  }
+ },
+ {
+  "slug": "granada",
+  "name": "Granada",
+  "category": "Estacionales y exóticos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.35,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 4050,
+  "presentation": "unidad",
+  "sort": 71,
+  "arta": {
+   "nombre": "GRANADA",
+   "presentacion": "UN",
+   "precio": 4500.0
+  }
+ },
+ {
+  "slug": "jengibre",
+  "name": "Jengibre",
+  "category": "Estacionales y exóticos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.2,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 740,
+  "presentation": "200 g",
+  "sort": 72,
+  "arta": {
+   "nombre": "JENGIBRE",
+   "presentacion": "200 gs",
+   "precio": 825.0
+  }
+ },
+ {
+  "slug": "maracuya",
+  "name": "Maracuyá",
+  "category": "Estacionales y exóticos",
+  "unit": "kg",
+  "step": 0.25,
+  "est_kg": 1.0,
+  "bulto_qty": 10,
+  "bulto_label": "bulto a confirmar",
+  "storage": "fragil",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 9720,
+  "presentation": "",
+  "sort": 73,
+  "arta": {
+   "nombre": "MARACUYA",
+   "presentacion": "250 g",
+   "precio": 2700.0
+  }
+ },
+ {
+  "slug": "repollitos-de-bruselas",
+  "name": "Repollitos de Bruselas",
+  "category": "Estacionales y exóticos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Puesto frutas (a definir)",
+  "price": 4050,
+  "presentation": "bandeja",
+  "sort": 74,
+  "arta": {
+   "nombre": "REPOLLITOS DE BRUSELLAS",
+   "presentacion": "BANDEJA",
+   "precio": 4500.0
+  }
+ },
+ {
+  "slug": "aromaticas-atado-mixto",
+  "name": "Aromáticas (atado mixto)",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Granja (a definir)",
+  "price": 4050,
+  "presentation": "unidad",
+  "sort": 75,
+  "arta": {
+   "nombre": "AROMATICAS.",
+   "presentacion": "UN",
+   "precio": 4500.0
+  }
+ },
+ {
+  "slug": "brote-de-soja",
+  "name": "Brote de soja",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Granja (a definir)",
+  "price": 4050,
+  "presentation": "unidad",
+  "sort": 76,
+  "arta": {
+   "nombre": "BROTE DE SOJA",
+   "presentacion": "un",
+   "precio": 4500.0
+  }
+ },
+ {
+  "slug": "brotes-germinados",
+  "name": "Brotes germinados",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Granja (a definir)",
+  "price": 2700,
+  "presentation": "bandeja",
+  "sort": 77,
+  "arta": {
+   "nombre": "BROTES GERMINADOS",
+   "presentacion": "BANDEJA",
+   "precio": 3000.0
+  }
+ },
+ {
+  "slug": "champinones",
+  "name": "Champiñones",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Granja (a definir)",
+  "price": 5130,
+  "presentation": "bandeja",
+  "sort": 78,
+  "arta": {
+   "nombre": "CHAMPIGNON",
+   "presentacion": "BANDEJA",
+   "precio": 5700.0
+  }
+ },
+ {
+  "slug": "endivias",
+  "name": "Endivias",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Granja (a definir)",
+  "price": 10120,
+  "presentation": "paquete",
+  "sort": 79,
+  "arta": {
+   "nombre": "ENDIVIAS",
+   "presentacion": "paquete",
+   "precio": 11250.0
+  }
+ },
+ {
+  "slug": "girgolas",
+  "name": "Gírgolas",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Granja (a definir)",
+  "price": 8100,
+  "presentation": "bandeja",
+  "sort": 80,
+  "arta": {
+   "nombre": "GIRGOLAS",
+   "presentacion": "BANDEJA",
+   "precio": 9000.0
+  }
+ },
+ {
+  "slug": "huevos-de-codorniz",
+  "name": "Huevos de codorniz",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "fragil",
+  "supplier": "Granja (a definir)",
+  "price": 5400,
+  "presentation": "docena",
+  "sort": 81,
+  "arta": {
+   "nombre": "HUEVOS DE CODORNIZ",
+   "presentacion": "DOCENA",
+   "precio": 6000.0
+  }
+ },
+ {
+  "slug": "jalapeno",
+  "name": "Jalapeño",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.1,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "ambiente",
+  "supplier": "Granja (a definir)",
+  "price": 810,
+  "presentation": "100 g",
+  "sort": 82,
+  "arta": {
+   "nombre": "JALAPEÑO",
+   "presentacion": "100 g",
+   "precio": 900.0
+  }
+ },
+ {
+  "slug": "portobello",
+  "name": "Portobello",
+  "category": "Granja y hongos",
+  "unit": "unidad",
+  "step": 1,
+  "est_kg": 0.3,
+  "bulto_qty": 12,
+  "bulto_label": "bulto a confirmar",
+  "storage": "frio",
+  "supplier": "Granja (a definir)",
+  "price": 5220,
+  "presentation": "bandeja",
+  "sort": 83,
+  "arta": {
+   "nombre": "PORTOBELLO",
+   "presentacion": "BANDEJA",
+   "precio": 5800.0
+  }
+ },
+ {
+  "slug": "huevos",
+  "curado": true,
+  "category": "Granja y hongos",
+  "sort": 84
+ }
+]

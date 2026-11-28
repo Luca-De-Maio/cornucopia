@@ -1,0 +1,58 @@
+# Créditos de las fotos de producto
+
+Fotos de Openverse con licencias que permiten uso comercial. Producto recortado y puesto sobre el fondo de la marca.
+
+- **ajo**: «Garlic Bulbs 2», de JJ Harrison (https://www.jjharrison.com.au/) (CC BY 3.0). https://commons.wikimedia.org/w/index.php?curid=5767507
+- **akusay**: «Slice Napa cabbage into strips», de Kent Wang (CC BY-SA 2.0). https://www.flickr.com/photos/27454212@N00/290239865
+- **albahaca**: «Young Basil Plants Flower Pot», de autor desconocido (CC0). https://www.rawpixel.com/image/5965018/young-basil-plants-flower-pot
+- **arandanos**: «Free blueberries photo», de autor desconocido (CC0). https://www.rawpixel.com/image/5928408/image-public-domain-free-blueberries
+- **aromaticas-atado-mixto**: «the dills don't stand a chance», de bagaball (CC BY 2.0). https://www.flickr.com/photos/33756523@N05/5777241197
+- **banana**: «Banana illustration», de autor desconocido (CC0). https://www.rawpixel.com/image/7553689/image-plant-people-illustrations
+- **batata**: «Baked sweet potato», de matsuyuki (CC BY-SA 2.0). https://www.flickr.com/photos/12173213@N00/3289582743
+- **berenjena**: «Eggplants (1927) painting high resolution», de autor desconocido (CC0). https://www.rawpixel.com/image/7726725/image-plant-watercolor-art
+- **brocoli**: «Free closeup broccoli white background», de autor desconocido (CC0). https://www.rawpixel.com/image/5914374/image-public-domain-plant-green
+- **calabaza**: «Three butternut squash gray linen», de autor desconocido (CC0). https://www.rawpixel.com/image/3302470/free-photo-image-cc0-creative-commons
+- **cebolla**: «Ripe Onion White Background», de autor desconocido (CC0). https://www.rawpixel.com/image/5966197/ripe-onion-white-background
+- **champinones**: «White Mushrooms», de Mike Licht, NotionsCapital.com (CC BY 2.0). https://www.flickr.com/photos/9106303@N05/10786321835
+- **chaucha**: «Green Beans On White Background», de autor desconocido (CC0). https://www.rawpixel.com/image/5965682/green-beans-white-background
+- **coliflor**: «Free isolated cauliflower head image», de autor desconocido (CC0). https://www.rawpixel.com/image/5904635/photo-image-white-background-public-domain-nature
+- **esparragos**: «Free asparagus tip buds close», de autor desconocido (CC0). https://www.rawpixel.com/image/5913151/photo-image-background-public-domain-leaves
+- **frutilla**: «Fresh strawberries white background», de autor desconocido (CC0). https://www.rawpixel.com/image/6017767/photo-image-background-public-domain-plant
+- **girgolas**: «fungus (Agaricus euosmus) growing wood», de autor desconocido (CC0). https://www.rawpixel.com/image/13952498/fungus-agaricus-euosmus-growing-wood-watercolour-baker-1896
+- **huevos-de-codorniz**: «Hard Boiled Quail Eggs», de RatRanch (CC BY 2.0). https://www.flickr.com/photos/31696772@N00/192717282
+- **jengibre**: «Ginger root», de Kjokkenutstyr.net (CC BY-SA 2.0). https://www.flickr.com/photos/146966953@N02/37310945730
+- **kiwi**: «Free kiwi, slices, white background», de autor desconocido (CC0). https://www.rawpixel.com/image/5904925/photo-image-background-public-domain-fruit
+- **lechuga**: «Iceberg Lettuce», de craigsyboo (CC BY 2.0). https://www.flickr.com/photos/11325733@N07/4825221662
+- **lechuga-criolla**: «Red & Green Leaf Lettuce Vegetable Starts», de ShebleyCL (CC BY 2.0). https://www.flickr.com/photos/25636851@N03/47672452201
+- **lechuga-morada**: «Red Leaf Lettuce», de Leeks 'N' Bounds (CC BY-SA 2.0). https://www.flickr.com/photos/9027562@N05/624817999
+- **limon**: «Free lemons image», de autor desconocido (CC0). https://www.rawpixel.com/image/5906535/free-lemons-image-public-domain-fruit-cc0-photo
+- **mango**: «Closeup mango fruit white background», de autor desconocido (CC0). https://www.rawpixel.com/image/6035201/photo-image-background-public-domain-leaf
+- **manzana-roja**: «Free closeup red apple photo», de autor desconocido (CC0). https://www.rawpixel.com/image/5910802/image-public-domain-tree-plant
+- **manzana-verde**: «Closeup green apples white background», de autor desconocido (CC0). https://www.rawpixel.com/image/6029214/photo-image-background-public-domain-green
+- **maracuya**: «Maracujá, Maracuyá, Passion Fruit, Fruta de la Pasión», de VIc Lic (CC BY 2.0). https://www.flickr.com/photos/72675636@N00/270486478
+- **melon**: «Closeup fresh Canary melon white», de autor desconocido (CC0). https://www.rawpixel.com/image/6034879/photo-image-background-public-domain-fruit
+- **morron-amarillo**: «Yellow Bell Pepper», de Sharunas Jurevic (CC BY 2.0). https://www.flickr.com/photos/51671102@N04/5572058294
+- **morron-rojo**: «Free red bell pepper image», de autor desconocido (CC0). https://www.rawpixel.com/image/5902139/photo-image-white-background-public-domain-leaves
+- **morron-verde**: «Bell pepper clipart, illustration», de autor desconocido (CC0). https://www.rawpixel.com/image/7580084/image-plant-illustrations-public-domain
+- **naranja**: «Closeup fresh orange white background», de autor desconocido (CC0). https://www.rawpixel.com/image/6024030/photo-image-background-public-domain-fruit
+- **pak-choi**: «Bok choy 小白菜 and napa cabbage 奶白菜», de Phoebe Lim (CC BY-SA 2.0). https://www.flickr.com/photos/71837271@N00/8591314087
+- **palta-hass**: «None», de autor desconocido (CC0). https://www.rawpixel.com/image/5948011/free-public-domain-cc0-photo
+- **papa**: «Free potatoes white background photo», de autor desconocido (CC0). https://www.rawpixel.com/image/5911865/image-background-public-domain-white
+- **papaya**: «Papaya star cut», de Tatters ✾ (CC BY-SA 2.0). https://www.flickr.com/photos/62938898@N00/9916333324
+- **papines**: «New Potatoes», de lindstormORG (CC BY 2.0). https://www.flickr.com/photos/9640215@N02/2812910869
+- **pepino**: «Cucumber Harvest», de David Davies (CC BY-SA 2.0). https://www.flickr.com/photos/44124390461@N01/4782586685
+- **pera**: «Still Life Pear Insects, 1765», de autor desconocido (CC0). https://www.rawpixel.com/image/18950446/still-life-with-pear-and-insects-1765-justus-juncker
+- **perejil**: «Free parsley bundle white background», de autor desconocido (CC0). https://www.rawpixel.com/image/5922660/photo-image-background-public-domain-green
+- **pomelo**: «Grapefruits», de tacowitte (CC BY 2.0). https://www.flickr.com/photos/31817492@N00/1508715301
+- **remolacha**: «Beetroot osmosis experiment», de brittgow (CC BY 2.0). https://www.flickr.com/photos/26489950@N03/4782554554
+- **repollitos-de-bruselas**: «brussel sprouts», de Muffet (CC BY 2.0). https://www.flickr.com/photos/53133240@N00/10141592264
+- **repollo-rojo**: «Red Cabbage», de fdecomite (CC BY 2.0). https://www.flickr.com/photos/21649179@N00/5333037341
+- **tomate-cherry**: «Free cherry tomatoes stem white», de autor desconocido (CC0). https://www.rawpixel.com/image/5905102/photo-image-public-domain-plant-nature
+- **tomate-cherry-amarillo**: «yellow cherry tomato», de tonrulkens (CC BY-SA 2.0). https://www.flickr.com/photos/47108884@N07/6951843983
+- **tomate-redondo**: «Closeup red tomatoes white background», de autor desconocido (CC0). https://www.rawpixel.com/image/6017278/photo-image-background-public-domain-red
+- **uva-blanca**: «Green Grapes», de włodi (CC BY-SA 2.0). https://www.flickr.com/photos/19716902@N00/3377853662
+- **uva-negra-o-roja**: «Whole red grapes white background», de U.S. Department of Agriculture (CC0). https://www.rawpixel.com/image/8733852/photo-image-white-background-public-domain-food
+- **verdeo**: «Spring onion illustration», de autor desconocido (CC0). https://www.rawpixel.com/image/7714762/image-plant-people-leaf
+- **zanahoria**: «Free carrot image», de autor desconocido (CC0). https://www.rawpixel.com/image/5914574/free-carrot-image-public-domain-food-cc0-photo
+- **zapallito**: «Round zucchini 2017 A2», de Fructibus (CC0). https://commons.wikimedia.org/w/index.php?curid=64013986
+- **zucchini**: «Zucchini», de cbb4104 (CC BY 2.0). https://www.flickr.com/photos/68552389@N00/5717094450
