@@ -43,7 +43,7 @@ h1, h2, h3, h4 { font-family: var(--f-display), "Helvetica Neue", Arial, sans-se
 /* ---------- Encabezado ---------- */
 .site-top { background: var(--bg); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
 .site-top .frame { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 96px; }
-.logo { font-weight: 700; font-size: 30px; letter-spacing: -0.05em; text-transform: uppercase; text-decoration: none; }
+.logo { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; font-size: 30px; letter-spacing: -0.05em; text-transform: uppercase; text-decoration: none; }
 .site-nav { display: flex; gap: 56px; }
 .site-nav a { font-weight: 700; font-size: 19px; letter-spacing: -0.04em; text-transform: uppercase; text-decoration: none; }
 .site-nav a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
@@ -221,3 +221,5 @@ td.r, th.r { text-align: right; }
 .page { padding-top: 32px; padding-bottom: 56px; }
 .page h1 { font-size: clamp(36px, 5vw, 56px); }
 .timeline { padding-left: 18px; margin: 0 0 16px; } .timeline li { margin: 2px 0; }
+.logo .cornucopia-mark { flex: none; }
+@media (max-width: 700px) { .logo .cornucopia-mark { width: 44px; height: 32px; } }

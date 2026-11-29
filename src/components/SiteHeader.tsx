@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { BRAND } from "@/lib/config";
+import CornucopiaMark from "./CornucopiaMark";
 
 /** Encabezado: logo a la izquierda, secciones al centro, pedido a la derecha. `ticker` queda por compatibilidad. */
 export default function SiteHeader(_: { ticker?: boolean } = {}) {
   return (
     <header className="site-top">
       <div className="frame">
-        <Link href="/" className="logo">
-          {BRAND}
+        <Link href="/" className="logo" aria-label={`${BRAND}, inicio`}>
+          <CornucopiaMark />
+          <span>{BRAND}</span>
         </Link>
         <nav className="site-nav" aria-label="Secciones">
           <Link href="/#tienda">Tienda</Link>

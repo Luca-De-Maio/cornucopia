@@ -1,6 +1,6 @@
 // Reglas del negocio en un solo lugar. Cambiar acá, no en las páginas.
 
-export const BRAND = process.env.NEXT_PUBLIC_BRAND ?? "Verdulería";
+export const BRAND = process.env.NEXT_PUBLIC_BRAND ?? "Cornucopia";
 
 /** Pedido mínimo para envío gratis, en pesos. */
 export const MIN_ORDER = 30_000;
