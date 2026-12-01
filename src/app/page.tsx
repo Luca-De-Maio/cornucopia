@@ -5,6 +5,7 @@ import Shop from "@/components/Shop";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { CUTOFF_HOUR, WHATSAPP } from "@/lib/config";
+import { chatEnabled } from "@/lib/chat";
 import { canasta, listProducts } from "@/lib/data";
 import { dateLabel } from "@/lib/format";
 import { deliveryDates } from "@/lib/logic";
@@ -78,7 +79,7 @@ export default function Home() {
         </section>
 
         <section className="frame" id="tienda">
-          <Shop products={listProducts()} canasta={canasta()} photos={photos()} />
+          <Shop products={listProducts()} canasta={canasta()} photos={photos()} chat={chatEnabled()} />
         </section>
 
         {/* Garantía, en bloque de texto */}

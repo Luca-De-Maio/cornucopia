@@ -81,3 +81,11 @@ Las correcciones hechas al plan durante la ejecución están en `PLAN-IMPLEMENTA
 ejecución»); el detalle por paso, en las notas de `TRAZABILIDAD.md`. Estado: 210 tests, 49/84 IDs hechos.
 Luca propuso un chat que arme el carrito: quedó como propuesta L4 con decisión d14 (proveedor y costo), sin construir.
 No hubo commits, deploy ni mensajes enviados.
+
+## 01/12/2026 · Asistente que arma el carrito (L4, d14) construido, apagado por defecto
+
+Luca pidió construirlo. Está en `src/lib/chat.ts`, `src/app/api/chat/route.ts` y `src/components/CartChat.tsx`.
+- Propone productos del catálogo activo con cantidades; el servidor las ajusta (ids que existen, múltiplos del paso, topes, máx. 15 líneas) y calcula los montos. El cliente toca «Sumar al carrito» y sigue el checkout de siempre. No toca checkout, pagos, saldo ni pedidos.
+- Se prende solo con `CHAT_ENABLED=1` y `ANTHROPIC_API_KEY`. Modelo `CHAT_MODEL` (por defecto `claude-opus-5-5`, esfuerzo bajo, catálogo en caché). Topes: `CHAT_PER_IP_HOUR` (30) y `CHAT_DAILY_MAX` (400), 12 mensajes por conversación, 600 caracteres por mensaje.
+- Al modelo sale solo el catálogo y lo que la persona escribe; la UI avisa que no ponga datos personales. No se guardan conversaciones.
+- Pendiente antes de prenderlo en producción: clave de la API con tope de gasto, mención en la política de privacidad (procesamiento por un proveedor de IA), prueba con conversaciones reales y la métrica SUG-03 (% de carritos del chat confirmados sin cambios).

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { useCart } from "@/lib/cart";
+import CartChat from "./CartChat";
 import { MIN_ORDER } from "@/lib/config";
 import { money, qtyLabel } from "@/lib/format";
 import { quote } from "@/lib/logic";
@@ -34,8 +35,8 @@ function meta(p: Product): string {
 const norm = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const catId = (c: string) => "cat-" + norm(c).replace(/[^a-z0-9]+/g, "-");
 
-export default function Shop(props: { products: Product[]; canasta: { productId: number; qty: number }[]; photos: string[] }) {
-  const { products, canasta, photos } = props;
+export default function Shop(props: { products: Product[]; canasta: { productId: number; qty: number }[]; photos: string[]; chat?: boolean }) {
+  const { products, canasta, photos, chat } = props;
   const { cart, ready, setQty, addMany } = useCart();
   const [search, setSearch] = useState("");
   const [tab, setTab] = useState<string | null>(null);
@@ -144,6 +145,8 @@ export default function Shop(props: { products: Product[]; canasta: { productId:
           </section>
         );
       })}
+
+      {chat && <CartChat onAdd={addMany} />}
 
       <div className="cartbar">
         <div className="inner">
