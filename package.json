@@ -1,7 +1,17 @@
 {
-  "name": "verdu-web",
+  "name": "cornucopia",
   "version": "0.1.0",
   "private": true,
+  "description": "Online produce shop with back office: order state machine, idempotent checkout, packing with QR bag labels and delivery routes. Next.js 16 + SQLite + Playwright.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luca-De-Maio/cornucopia.git"
+  },
+  "homepage": "https://github.com/Luca-De-Maio/cornucopia#readme",
+  "bugs": {
+    "url": "https://github.com/Luca-De-Maio/cornucopia/issues"
+  },
+  "author": "Luca De Maio (https://github.com/Luca-De-Maio)",
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",
