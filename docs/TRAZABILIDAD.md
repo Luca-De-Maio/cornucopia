@@ -257,7 +257,7 @@ FO-§1.0 sigue **pendiente** después de P02: la tabla de transiciones, los even
   (hoy) no cambia nada y el pedido queda `sin_verificar`. Los pedidos viejos quedan `sin_verificar`: no se inventan
   coordenadas.
 - **Siguen pendientes:** RUT-01 (pin «¿Es acá?» en el checkout: requiere proveedor de mapa/tiles, d06), RUT-02
-  (evaluar términos, límites y costo de USIG antes de conectarlo), DIF-B. Los polígonos los valida Facu.
+  (evaluar términos, límites y costo de USIG antes de conectarlo), DIF-B. Los polígonos los valida operaciones.
 
 ### Notas de P16 (28/11/2026)
 

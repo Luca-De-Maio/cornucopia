@@ -8,8 +8,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-## Contexto compartido del proyecto
+## Contexto del proyecto
 
 Antes de planificar o implementar registro, saldo, reajustes o notificaciones, leé
-`docs/MEMORIA-COMPARTIDA.md`. Distingue el criterio conversado de las decisiones
-pendientes; no implica que esas funciones ya estén implementadas.
+`docs/OPERACION-Y-POSVENTA.md` (§6b clientes sin cuenta, §6c reajuste cobrable) y
+`docs/FLUJO-ORDENES.md`. Las especificaciones mandan sobre el código.

@@ -18,7 +18,7 @@ const uniq = () => `u${Date.now().toString(36)}${Math.random().toString(36).slic
 
 test("FO-§6.8 permite crear usuarios con rol y entrar con clave, o con PIN el armador", () => {
   const u = uniq();
-  const r = createStaff({ login: u, name: "Facu", role: "armador", password: "una-clave-larga", pin: "482913" }, ADMIN);
+  const r = createStaff({ login: u, name: "Ana Prueba", role: "armador", password: "una-clave-larga", pin: "482913" }, ADMIN);
   expect(r.ok).toBe(true);
   expect(login(u, "una-clave-larga")).toMatchObject({ ok: true, staff: { role: "armador" } });
   expect(login(u.toUpperCase(), "482913")).toMatchObject({ ok: true });
