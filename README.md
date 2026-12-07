@@ -1,5 +1,7 @@
 # Cornucopia
 
+[![CI](https://github.com/Luca-De-Maio/cornucopia/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-De-Maio/cornucopia/actions/workflows/ci.yml)
+
 Online produce shop with a full back office, built as a pilot for a small fresh-produce delivery business in
 Buenos Aires. Customers order fruit and vegetables for a scheduled delivery day; staff then buy, pack, label and
 deliver those orders, and handle payments, weight adjustments and claims afterwards.
@@ -133,7 +135,7 @@ The SQLite database is created and seeded on first run at `data/verdu.db`.
 
 ```bash
 npx playwright install chromium
-npm run typecheck
+npm run typecheck  # generates Next.js route types (next typegen), then tsc --noEmit
 npm test           # Playwright: starts a dev server on :3100 with a fresh test database
 ```
 
@@ -141,6 +143,9 @@ The suite has **214 tests** (190 in the Node project that exercise `src/lib` dir
 database, and 24 end-to-end tests in an emulated Pixel 7). Test titles start with the requirement ID they cover
 (`FO-§6.6`, `REA-03`, …) and state whether they check an allowed (`permite`) or rejected (`rechaza`) behavior;
 `npm run trazabilidad` cross-checks those IDs against the specs in `docs/` and the Playwright JSON report.
+
+GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs the typecheck and the full suite on
+Node 24 for every push to `main` and every pull request.
 
 ## Status
 
