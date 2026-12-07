@@ -1,4 +1,4 @@
-// Catálogo inicial. Precio = Arta (23/11/2026) −10 %, redondeado a $10.
+// Catálogo inicial. Precios de referencia del piloto, redondeados a $10.
 // Bultos según el boletín del Mercado Central del 20/11/2026 (calidad 1A).
 // Proveedores "a definir" hasta cotizar en el Mercado.
 import catalog from "./catalog.json";
@@ -33,7 +33,7 @@ const CURATED: Curated[] = [
 type CatalogRow = Partial<Seed> & { slug: string; category: string; sort: number; curado?: boolean };
 
 /**
- * Catálogo completo: lo genera research/build_catalogo_web.py desde el relevamiento de Arta.
+ * Catálogo completo: lo genera research/build_catalogo_web.py a partir de los precios de referencia del piloto.
  * Los curados (bultos verificados en el boletín) mantienen sus datos; el catálogo pone orden y categoría.
  */
 export const SEED_PRODUCTS: Seed[] = (catalog as CatalogRow[]).map((row) => {

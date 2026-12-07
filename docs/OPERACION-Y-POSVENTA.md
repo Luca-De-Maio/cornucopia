@@ -162,14 +162,14 @@ Cada una tiene un gancho que sí se hace ahora y un criterio de «listo para act
 
 ---
 
-## 6b. Clientes sin cuenta (de `MEMORIA-COMPARTIDA.md`, aprobado 27/11)
+## 6b. Clientes sin cuenta (acordado después del plan, aprobado 27/11)
 
 | ID | Requisito |
 |---|---|
 | CLI-01 | Escribir un teléfono en el checkout no prueba que sea de quien compra. Un pedido con un teléfono existente **no** pisa nombre, dirección ni zona del perfil, y **no** usa saldo a favor ni cobra deuda hasta que alguien del negocio verifique el número por WhatsApp (`customers.verified_at`). Hecho en P00. |
 | CLI-02 | La verificación registra quién la hizo y con qué evidencia (conversación de WhatsApp desde ese número). Hoy registra solo la fecha; el actor llega con usuarios en P03. |
 
-## 6c. Reajuste cobrable (de `MEMORIA-COMPARTIDA.md`, plan v2 P08, 27/11)
+## 6c. Reajuste cobrable (acordado después del plan, plan v2 P08, 27/11)
 
 Cuando el peso real supera lo pedido (con el tope del 10 %), la diferencia se cobra como **un cobro adicional
 vinculado al pedido**, sin editar el pago original. Primero por transferencia manual; Mercado Pago cuando exista (L1).

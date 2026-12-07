@@ -24,7 +24,7 @@ Las otras (2, 5, 6, 7, 9, 10, 11, 12) siguen abiertas y bloquean solo el paso qu
    teléfono; (b) `saveWeights` hace `DELETE` de créditos y marca «armado» un pedido sin pagar.
 2. **Menos pasos.** P04+P05 se juntan (async y Postgres en un paso, dos commits); P17+P18 se juntan (reclamos e
    incidencias). El segundo modo de armado (P20) pasa a «después del piloto»: se mide en S3 antes de construirlo.
-3. **Lo conversado después del plan entra al plan.** El reajuste cobrable de `MEMORIA-COMPARTIDA.md` es un paso propio
+3. **Lo conversado después del plan entra al plan.** El reajuste cobrable (acordado después del plan) es un paso propio
    (REA). El correo transaccional (Resend) queda como paso condicional, porque falta decidir proveedor y no bloquea.
 4. **Legibilidad.** Cada paso cerrado deja en el tablero una línea en castellano llano de qué cambió para el negocio.
 
@@ -381,11 +381,11 @@ Cada integración tendrá interfaz propia, falso en tests, timeout/reintentos co
 | 3 | Excepciones de seguridad y políticas incompletas de §2 | Aprobar autenticación por tipo de actor; 12 h admin [supuesto]; reprogramación con intento nuevo, reglas de saldo/cero/pago tardío y familia propuestas. Sin aprobación, frenar esos endpoints. | P01/P02/P06/P09/P16 |
 | 4 | Postgres, región, backup y presupuesto | Neon provisional con backup diario y restauración ensayada; comparar Supabase antes de contratar. No aceptar gratis como garantía de recuperación. | P05 |
 | 5 | Fotos, retención y acceso | Blob privado detrás de interfaz; separar reclamos de fotos compartibles, tokens vencibles; plazo de retención definido con profesional, no inventado. | P11 |
-| 6 | Geocoder, pin, polígonos y depósito | USIG si licencia/cuotas permiten; Google solo resolviendo restricciones. Facu valida polígonos y dirección del depósito; quitar convenio abierto. | P14/P15 |
+| 6 | Geocoder, pin, polígonos y depósito | USIG si licencia/cuotas permiten; Google solo resolviendo restricciones. Operaciones valida polígonos y dirección del depósito; quitar convenio abierto. | P14/P15 |
 | 7 | DEV-05 y contabilidad del reclamo | $8.000 y <2 reclamos previos/30 días solo como supuestos iniciales, configurables; calidad solamente, equivocado/faltó requieren admin. Contar previos abiertos/aprobados/resueltos; revisar rechazados por abuso. | P17 |
 | 8 | Caja 12 o 15 kg y frío | 12 kg hasta prueba física con 25 % de margen; conservar frío en diciembre. Invierno: decidir tras medición, no por calendario solo. | P10/P12 |
 | 9 | Reemplazos, etiquetas y muestra | Sin recargo, devolución de diferencia; dos vistas de etiqueta; 1/5 con segundo operador [supuesto]. Elegir tamaño físico si 40 mm + contenido no entra en 100×60. | P10/P12 |
-| 10 | Parámetros, cupos y fechas excepcionales | Arrancar con supuestos documentados 5 min/18 km/h/12 pedidos/160 kg/1,4; Facu confirma capacidad y segundo viaje. S4 23/12 o alternativa 7/1 con horario MCBA confirmado; recalcular si cambia S1. | P06/P15 |
+| 10 | Parámetros, cupos y fechas excepcionales | Arrancar con supuestos documentados 5 min/18 km/h/12 pedidos/160 kg/1,4; Operaciones confirma capacidad y segundo viaje. S4 23/12 o alternativa 7/1 con horario MCBA confirmado; recalcular si cambia S1. | P06/P15 |
 | 11 | Cuenta MP y canal de avisos | Transferencia/link manual hasta conciliación validada; WhatsApp manual autorizado con datos mínimos. Reembolso automático y factura API siguen apagados aunque MP cobre. | P08/P21 |
 | 12 | Capacidad de implementación y revisión | Confirmar 6 h/día [supuesto], quién revisa dinero/permisos y disponibilidad del 8/12; elegir modo producto solo tras medir en S3. | Estimación/P20/P22 |
 
